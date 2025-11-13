@@ -1,0 +1,3 @@
+requests
+openAi
+python-dotenv
